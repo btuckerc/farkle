@@ -2,6 +2,15 @@
 
 Fast, flexible **scorekeeping for the Farkle dice game** — with tap-to-score dice, manual mode for physical dice, and optional nearby multiplayer.
 
+[Get Farkle Scorer on the App Store](https://apps.apple.com/us/app/farkle-scorer/id6756927115)
+
+## Can we use real dice without internet access?
+
+Yes. Use **Manual mode** to enter the score you worked out at the table,
+or tap the dice you rolled to let the app calculate it. Set house rules
+before play. One device can keep score offline. Nearby multiplayer is
+optional and uses the local network. See [what stays on your device](PRIVACY_POLICY.md).
+
 ## Highlights
 - **Tap-to-score**: select dice and bank points quickly
 - **Manual mode**: enter scores when you’re rolling real dice
